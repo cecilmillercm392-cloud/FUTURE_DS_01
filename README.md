@@ -1,3 +1,15 @@
+##Live Dashboard
+
+Explore the interactive Superstore Sales Analysis dashboard:
+
+[**View Live Dashboard**](https://futureds01-pw3vsgjixcqgmt794agwpk.streamlit.app/)
+
+The dashboard provides interactive insights into:
+- Sales and profit performance.
+- Regional sales trends.
+- Product category analysis.
+- Customer segment performance.
+- Yearly sales trends.
 
 # Superstore Sales Analysis
 
